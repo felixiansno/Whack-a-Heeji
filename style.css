@@ -1,0 +1,114 @@
+/* Menggunakan font pixel untuk seluruh body */
+body {
+    font-family: 'Pixelify Sans', cursive;
+    background-color: #ffe0f0; /* Warna pink muda, terinspirasi dari estetika cerah K-POP */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #333;
+}
+
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 8px 8px 0px 0px #7b9eef; /* Shadow tebal ala retro/pixel */
+    text-align: center;
+    border: 3px solid #333;
+}
+
+h1 {
+    color: #4a6fe6; /* Biru cerah ala New Jeans */
+    font-size: 3em;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 0 #fff;
+}
+
+.subtitle {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    color: #8a2be2; /* Ungu untuk penekanan */
+}
+
+/* Papan Skor */
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    background-color: #333;
+    color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border: 2px solid #000;
+}
+
+.score-item .label {
+    font-weight: bold;
+    margin-right: 5px;
+    color: #f7d162; /* Kuning cerah */
+}
+
+/* Tombol Mulai */
+#start-button {
+    padding: 10px 20px;
+    font-size: 1.2em;
+    font-family: 'Pixelify Sans', cursive;
+    background-color: #ff5e91; /* Pink Hype Boy */
+    color: white;
+    border: 3px solid #000;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    box-shadow: 4px 4px 0 #000;
+    transition: all 0.1s;
+}
+
+#start-button:active {
+    box-shadow: 0 0 0 #000;
+    transform: translate(4px, 4px);
+}
+
+/* Grid Permainan (9 Kotak) */
+.game-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 15px;
+    width: 330px; /* Ukuran total grid */
+    height: 330px;
+    margin: 0 auto;
+    background-color: #90ee90; /* Warna dasar seperti lapangan */
+    padding: 10px;
+    border: 5px solid #000;
+    border-radius: 5px;
+}
+
+.hole {
+    width: 100px;
+    height: 100px;
+    background-color: #c0c0c0; /* Abu-abu default */
+    border: 3px solid #000;
+    border-radius: 10px;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><text x="0" y="28" style="font-family:Pixelify Sans, sans-serif; font-size:24px; fill:%23000;">🔨</text></svg>') 16 16, pointer; /* Kursor palu ala pixel (contoh) */
+    position: relative;
+    overflow: hidden;
+}
+
+/* Status Kotak Menyala/Aktif */
+.hole.active {
+    background-color: #ffd700; /* Kuning emas saat aktif */
+    /* Secara opsional, tambahkan "Heeji" (karakter New Jeans) di sini */
+}
+
+.hole:hover {
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Pesan Game */
+#game-message {
+    margin-top: 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #4a6fe6;
+}

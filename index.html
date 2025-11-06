@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack-a-Heeji - NewJeans Hype Boy Era</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WHACK-A-HEEJI</h1>
+        <p class="subtitle">~ NewJeans Hype Boy Era ~</p>
+
+        <div class="score-board">
+            <div class="score-item">
+                <span class="label">Skor:</span>
+                <span id="score">0</span>
+            </div>
+            <div class="score-item">
+                <span class="label">Waktu:</span>
+                <span id="time-left">30</span>
+            </div>
+        </div>
+
+        <button id="start-button">Mulai Game!</button>
+
+        <div class="game-grid">
+            <div class="hole" data-index="0"></div>
+            <div class="hole" data-index="1"></div>
+            <div class="hole" data-index="2"></div>
+            <div class="hole" data-index="3"></div>
+            <div class="hole" data-index="4"></div>
+            <div class="hole" data-index="5"></div>
+            <div class="hole" data-index="6"></div>
+            <div class="hole" data-index="7"></div>
+            <div class="hole" data-index="8"></div>
+        </div>
+
+        <p id="game-message">Klik "Mulai Game!" untuk bermain.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
